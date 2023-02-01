@@ -1,0 +1,1 @@
+Meeting 1 will be on Saturday, February 4th. The minutes will be uploaded at a later date.
