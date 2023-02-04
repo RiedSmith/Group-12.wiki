@@ -9,3 +9,4 @@ Buying and Selling
 
 Meeting 2/4/23  
 Worked more on the SRS document as well as assigning chunks of section 3 and 4 for each group member to complete.
+Each member finished cloning the repository from GitHub 
