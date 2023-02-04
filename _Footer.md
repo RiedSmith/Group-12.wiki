@@ -7,6 +7,7 @@ Location Based Selling
 Browsing
 Buying and Selling 
 
-Meeting 2/4/23  
+Meeting 2/4/23  (90 minutes)
 Worked more on the SRS document as well as assigning chunks of section 3 and 4 for each group member to complete.
-Each member finished cloning the repository from GitHub 
+Each member finished cloning the repository from GitHub containing the boilercode that we pushed into the repository.
+
