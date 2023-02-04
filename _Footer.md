@@ -1,4 +1,4 @@
-Meeting 2/2/23
+Meeting 2/2/23  (60 minutes)
 Fleshed out design document and came up with a more cohesive idea for the website's design.
 
 Basic Features:
@@ -6,3 +6,6 @@ Guest, Buyer, Seller, and Admin Accounts
 Location Based Selling
 Browsing
 Buying and Selling 
+
+Meeting 2/4/23  
+Worked more on the SRS document as well as assigning chunks of section 3 and 4 for each group member to complete.
