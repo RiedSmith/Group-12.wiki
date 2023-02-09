@@ -16,6 +16,19 @@ I am a Seller and I want to check my messages the moment I login because, commun
 
 I am a Seller and I want to have an escrow service so that I can see a customer is serious about purchasing something before I meet with them.
 
-/- User story zone 3 -/
+## User Story ID: #5
 
-As a buyer, I want to be able to create an account and then view any listings near my location.
+As a buyer, I want to be able to create an account and then view any listings near my location, to see if I can meet up with the seller or just ask them to ship the item.
+
+## User Story ID: #6
+
+As a buyer, I want to be able to view the items I have on a watchlist, as I might want to make a decision later.
+
+## User Story ID: #7
+
+As a buyer, I want to be able to directly message the seller about an item, just to see if it's something I'd be sure I'd want to buy.
+
+## User Story ID: #8
+
+As a buyer, I want to be able to filter certain items I am looking for, this would help me find more specific listings faster.
+
