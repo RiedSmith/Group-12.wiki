@@ -32,3 +32,10 @@ As a buyer, I want to be able to directly message the seller about an item, just
 
 As a buyer, I want to be able to filter certain items I am looking for, this would help me find more specific listings faster.
 
+## User Story ID: #9
+
+As a guest, I want to be able to browse any item listings without making an account.
+
+## User Story ID: #10
+
+As a guest, I want to be able to use the search feature to search for specific items with available listings.
