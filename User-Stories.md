@@ -46,4 +46,8 @@ As a guest, I want to be able to have the option to create an account so that I 
 
 ## User Story ID: #12
 
-As an Admin, I want to be able to see what sellers have sold to which buyers.
+As an admin, I want to be able to see what sellers have sold to which buyers.
+
+## User Story ID: #13
+
+As and admin, I want to be able to check the traffic on the site, and how many users are active at any given time.
