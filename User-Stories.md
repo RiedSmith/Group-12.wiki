@@ -39,3 +39,7 @@ As a guest, I want to be able to browse any item listings without making an acco
 ## User Story ID: #10
 
 As a guest, I want to be able to use the search feature to search for specific items with available listings.
+
+## User Story ID: #11
+
+As a guest, I want to be able to have the option to create an account so that I can become a buyer or seller.
