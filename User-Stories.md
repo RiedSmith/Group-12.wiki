@@ -6,7 +6,7 @@ I am a Seller and I want to check my listings the moment I login because, I valu
 
 ### Breakdown 1:
 
-##################################################################### HERE
+
 ## User Story ID: #2
 
 I am a Seller and I want to have a more secure login process because, I highly value security.
