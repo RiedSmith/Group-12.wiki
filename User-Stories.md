@@ -4,6 +4,9 @@
 
 I am a Seller and I want to check my listings the moment I login because, I value a concise and intuitive vending experience on a website.
 
+### Breakdown 1:
+
+
 ## User Story ID: #2
 
 I am a Seller and I want to have a more secure login process because, I highly value security.
