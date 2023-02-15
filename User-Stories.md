@@ -11,17 +11,29 @@ I am a Seller and I want to check my listings the moment I login because, I valu
 
 I am a Seller and I want to have a more secure login process because, I highly value security.
 
+### Breakdown 2:
+
+
 ## User Story ID: #3
 
 I am a Seller and I want to check my messages the moment I login because, communication with a client is important to me.
+
+### Breakdown 3:
+
 
 ## User Story ID: #4
 
 I am a Seller and I want to have an escrow service so that I can see a customer is serious about purchasing something before I meet with them.
 
+### Breakdown 4:
+
+
 ## User Story ID: #5
 
 As a buyer, I want to be able to create an account and then view any listings near my location, to see if I can meet up with the seller or just ask them to ship the item.
+
+### Breakdown 5:
+
 
 ## User Story ID: #6
 
