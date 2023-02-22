@@ -9,3 +9,6 @@ Worked more on the SRS document as well as assigning chunks of section 3 and 4 f
 
 ## Meeting 2/7/23 (90 minutes)
 The group met with the TA and received feedback on our current progress. Was told our SRS document was close to completion but our GitHub repository was lacking some of the requirements listed in the grading rubric. Began working to bring our GitHub closer to completion.
+
+## Meeting 2/18/23 (40 minutes)
+Began issuing each member diagrams to complete as well as deciding the user stories that the group members will provide function breakdowns. Began working on the breakdowns of the user stories.
