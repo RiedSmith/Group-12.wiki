@@ -30,7 +30,7 @@ I am a Seller and I want to have an escrow service so that I can see a customer 
 
 ## User Story ID: #5
 
-As a buyer, I want to be able to create an account and then view any listings near my location, to see if I can meet up with the seller or just ask them to ship the item.
+As a buyer, I want to be able to create an account and then view any listings near my location, to see if I can meet up with the seller.
 
 ### Breakdown 5: To accomplish this goal, we would set up a database that will store the user's information. Thus use the user's location provided and display other listings near the seller.
 
