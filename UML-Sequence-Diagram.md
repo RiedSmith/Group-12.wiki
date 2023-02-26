@@ -34,7 +34,8 @@
 
 ## User Story ID: #11
 
-![GuestSeqDiag2](https://user-images.githubusercontent.com/123522289/221439204-7742f45d-4a86-48ee-9b2b-dab8cea4f524.PNG)
+![GuestSeqDiag2](https://user-images.githubusercontent.com/123522289/221439315-3704215b-009d-45b1-96d0-5ed3ab7be883.PNG)
+
 
 ## User Story ID: #12
 
