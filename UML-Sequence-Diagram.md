@@ -26,9 +26,15 @@
 
 ## User Story ID: #9
 
+![GuestSeqDiag1](https://user-images.githubusercontent.com/123522289/221439184-9c72649f-db07-4896-9820-d153498602ce.PNG)
+
 ## User Story ID: #10
 
+![GuestSeqDiag1](https://user-images.githubusercontent.com/123522289/221439197-88b76dc8-b19b-4c8a-b534-f3517f587926.PNG)
+
 ## User Story ID: #11
+
+![GuestSeqDiag2](https://user-images.githubusercontent.com/123522289/221439204-7742f45d-4a86-48ee-9b2b-dab8cea4f524.PNG)
 
 ## User Story ID: #12
 
