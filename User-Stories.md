@@ -21,13 +21,6 @@ I am a Seller and I want to check my messages the moment I login because, commun
 ### Breakdown 3:
 
 
-## User Story ID: #4
-
-I am a Seller and I want to have an escrow service so that I can see a customer is serious about purchasing something before I meet with them.
-
-### Breakdown 4:
-
-
 ## User Story ID: #5
 
 As a buyer, I want to be able to create an account and then view any listings near my location, to see if I can meet up with the seller.
