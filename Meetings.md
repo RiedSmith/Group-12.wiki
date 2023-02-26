@@ -12,3 +12,6 @@ The group met with the TA and received feedback on our current progress. Was tol
 
 ## Meeting 2/18/23 (40 minutes)
 Began issuing each member diagrams to complete as well as deciding the user stories that the group members will provide function breakdowns. Began working on the breakdowns of the user stories.
+
+## Meeting 2/26/23 (120 minutes)
+Finished sequence diagrams and began work on the activity and state diagrams.
