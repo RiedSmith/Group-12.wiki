@@ -18,7 +18,11 @@
 
 ## User Story ID: #9
 
+![image](https://user-images.githubusercontent.com/123522289/222984365-f9e23196-dae5-478c-85c8-5b25a53f597b.png)
+
 ## User Story ID: #10
+
+![image](https://user-images.githubusercontent.com/123522289/222984367-05bcfc6c-baec-4d98-b615-ec33c07b576e.png)
 
 ## User Story ID: #11
 
