@@ -2,9 +2,16 @@
 
 ## User Story ID: #1
 
+![seq1](https://user-images.githubusercontent.com/51760190/222983581-d439747f-a721-4a09-a4e9-d96d2d466786.jpg)
+
 ## User Story ID: #2
 
+![seq2](https://user-images.githubusercontent.com/51760190/222983592-bba6dbe7-f260-461d-91af-6b2ede8af67a.jpg)
+
 ## User Story ID: #3
+
+![seq3](https://user-images.githubusercontent.com/51760190/222983594-9ca3ded5-91f2-49bc-b628-213dfa9ea99c.jpg)
+
 
 ## User Story ID: #4
 
