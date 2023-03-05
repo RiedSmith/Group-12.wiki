@@ -18,11 +18,11 @@
 
 ## User Story ID: #9
 
-![image](https://user-images.githubusercontent.com/123522289/222984365-f9e23196-dae5-478c-85c8-5b25a53f597b.png)
+![image](https://user-images.githubusercontent.com/123522289/222985467-1d41e0bc-d717-4ae9-a8f4-7c6ccb68bcc8.png)
 
 ## User Story ID: #10
 
-![image](https://user-images.githubusercontent.com/123522289/222984367-05bcfc6c-baec-4d98-b615-ec33c07b576e.png)
+![image](https://user-images.githubusercontent.com/123522289/222985470-e00a6a49-8d75-418f-a7b0-2a169c843a4a.png)
 
 ## User Story ID: #11
 
