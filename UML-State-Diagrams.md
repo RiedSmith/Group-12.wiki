@@ -26,6 +26,6 @@
 
 ## User Story ID: #11
 
-![image](https://user-images.githubusercontent.com/123522289/222983039-222f422d-125f-4984-bcbf-724de9401264.png)
+![image](https://user-images.githubusercontent.com/123522289/222983795-4fc2eac7-8781-4b30-b31e-5614aab85468.png)
 
 ## User Story ID: #12
