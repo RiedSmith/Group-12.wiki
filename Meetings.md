@@ -15,3 +15,6 @@ Began issuing each member diagrams to complete as well as deciding the user stor
 
 ## Meeting 2/26/23 (120 minutes)
 Finished sequence diagrams and began work on the activity and state diagrams.
+
+## Meeting 3/5/23 (60 minutes)
+Continued work on state and activity diagrams. Finished large portion of individual activities and mapped out work for architectural diagram. 
