@@ -35,11 +35,11 @@
 
 ## User Story ID: #9
 
-![GuestSeqDiag1](https://user-images.githubusercontent.com/123522289/221439197-88b76dc8-b19b-4c8a-b534-f3517f587926.PNG)
+![image](https://user-images.githubusercontent.com/123522289/225478145-f56f54bf-7666-498d-8591-afa6c3aa7b5a.png)
 
 ## User Story ID: #10
 
-![GuestSeqDiag2](https://user-images.githubusercontent.com/123522289/221439315-3704215b-009d-45b1-96d0-5ed3ab7be883.PNG)
+![image](https://user-images.githubusercontent.com/123522289/225478148-9265ad13-2870-418a-b9ba-4edcf676dbeb.png)
 
 
 ## User Story ID: #11
