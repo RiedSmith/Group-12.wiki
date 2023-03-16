@@ -2,7 +2,7 @@
 
 ## User Story ID: #1
 
-![seq1](https://user-images.githubusercontent.com/51760190/222983581-d439747f-a721-4a09-a4e9-d96d2d466786.jpg)
+![sequence_UML_1](https://user-images.githubusercontent.com/51760190/225475453-f345975b-dd61-433b-851d-1197727c7935.png)
 
 ## User Story ID: #2
 
