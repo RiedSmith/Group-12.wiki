@@ -35,12 +35,11 @@
 
 ## User Story ID: #9
 
-![image](https://user-images.githubusercontent.com/123522289/225478145-f56f54bf-7666-498d-8591-afa6c3aa7b5a.png)
+![image](https://user-images.githubusercontent.com/123522289/225478326-85f10b6a-9ad7-4e3e-95e2-2a6054cfa265.png)
 
 ## User Story ID: #10
 
-![image](https://user-images.githubusercontent.com/123522289/225478148-9265ad13-2870-418a-b9ba-4edcf676dbeb.png)
-
+![image](https://user-images.githubusercontent.com/123522289/225478321-de515e70-2469-4928-8fe1-27bc7e699ff1.png)
 
 ## User Story ID: #11
 
