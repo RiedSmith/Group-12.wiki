@@ -54,16 +54,21 @@ As a buyer, I want to be able to filter certain items I am looking for, this wou
 As a guest, I want to be able to browse any item listings without making an account.
 
 ### Breakdown 8:
-
-
+In order to complete this task, we must display item listings to the user without prompting the user for a login or registration. The website will have to have a default guest portal that has limited access to functions that users with an account would otherwise be able to use.
 
 ## User Story ID: #9
 
 As a guest, I want to be able to use the search feature to search for specific items with available listings.
 
+### Breakdown 9:
+In order to complete this task, we must develop a search bar that takes input and compares it to item listings saved in the database. If the input string matches the name of an item listing the database will return the listing along with details specific to the listing. 
+
 ## User Story ID: #10
 
 As a guest, I want to be able to have the option to create an account so that I can become a buyer or seller.
+
+### Breakdown 10:
+In order to complete this task, we must create a button with a link to an input box that allows the guest user to register an account with the choice of making a buyer or seller account. The buyer and seller account will have different permissions.
 
 ## User Story ID: #11
 
