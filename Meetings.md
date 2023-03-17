@@ -18,3 +18,6 @@ Finished sequence diagrams and began work on the activity and state diagrams.
 
 ## Meeting 3/5/23 (60 minutes)
 Continued work on state and activity diagrams. Finished large portion of individual activities and mapped out work for architectural diagram. 
+
+## Meeting 3/15/23 (60 minutes)
+Completed architecture diagram and began to work on fixing errors in our state and sequence diagrams. Looked into the details of the component level diagram as well as began working on user story breakdowns.
