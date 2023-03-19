@@ -15,7 +15,7 @@
 
 ## User Story ID: #4
 
-![image](https://user-images.githubusercontent.com/116464424/226215955-1596ad31-f7e0-44c0-9e9c-3dd14db645a8.png)
+![image](https://user-images.githubusercontent.com/116464424/226215978-e5768d33-802d-4872-a7aa-c8d03bfc7e09.png)
 
 ## User Story ID: #5
 
