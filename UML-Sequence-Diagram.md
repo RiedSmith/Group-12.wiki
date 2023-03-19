@@ -6,7 +6,7 @@
 
 ## User Story ID: #2
 
-![seq2](https://user-images.githubusercontent.com/51760190/222983592-bba6dbe7-f260-461d-91af-6b2ede8af67a.jpg)
+![sequence_UML_2](https://user-images.githubusercontent.com/51760190/226199764-6e133eeb-6716-4f4e-9256-168ad61dc96d.png)
 
 ## User Story ID: #3
 
