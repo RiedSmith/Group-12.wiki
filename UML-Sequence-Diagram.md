@@ -10,7 +10,7 @@
 
 ## User Story ID: #3
 
-![seq3](https://user-images.githubusercontent.com/51760190/222983594-9ca3ded5-91f2-49bc-b628-213dfa9ea99c.jpg)
+![Sequence_UML_3](https://user-images.githubusercontent.com/51760190/226204661-ab42bad2-7256-4a15-890b-65a223805656.png)
 
 
 ## User Story ID: #4
