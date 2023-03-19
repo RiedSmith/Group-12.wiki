@@ -21,3 +21,6 @@ Continued work on state and activity diagrams. Finished large portion of individ
 
 ## Meeting 3/15/23 (60 minutes)
 Completed architecture diagram and began to work on fixing errors in our state and sequence diagrams. Looked into the details of the component level diagram as well as began working on user story breakdowns.
+
+## Meeting 3/19/23 (60 minutes)
+Finished fixing our state and sequence diagrams and made a concept map of our component level design diagram. Closed issues regarding fixing our diagrams and fixed minor errors in the architecture diagram.
