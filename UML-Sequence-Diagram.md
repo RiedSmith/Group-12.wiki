@@ -23,7 +23,7 @@
 
 ## User Story ID: #6
 
-![UML Sequence7 drawio](https://user-images.githubusercontent.com/116464424/221439011-d7f7ba7a-3779-41a2-8021-f486157b38e4.png)
+![image](https://user-images.githubusercontent.com/116464424/226215082-1eaf5795-09c6-46ed-9669-383b7df2d7b3.png)
 
 ## User Story ID: #7
 
