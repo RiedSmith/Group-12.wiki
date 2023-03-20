@@ -2,7 +2,7 @@
 
 ## User Story ID: #1
 
-![check_Listings](https://user-images.githubusercontent.com/51760190/223496651-50abc765-880c-422e-9c80-67f5148b2f1b.png)
+![seller_portal_State](https://user-images.githubusercontent.com/51760190/226429363-bace67a8-ef27-46a8-9cfc-272ba166ec92.png)
 
 ## User Story ID: #2
 
@@ -10,7 +10,9 @@
 
 ## User Story ID: #3
 
-![check_messages](https://user-images.githubusercontent.com/51760190/223496709-d006027d-8365-4fed-8d65-6630f7481327.png)
+![messages_state](https://user-images.githubusercontent.com/51760190/226429899-cd2ad09f-d45e-4d48-80be-5dbb9e121bc3.png)
+
+![listing_state](https://user-images.githubusercontent.com/51760190/226429914-43efe819-b5e7-47a2-bacf-f977f6013843.png)
 
 ## User Story ID: #4
 
