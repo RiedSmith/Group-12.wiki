@@ -20,9 +20,15 @@
 
 ## User Story ID: #5
 
+![image](https://user-images.githubusercontent.com/116464424/226479668-994c3dd8-b458-4ddc-b758-10af47095f21.png)
+
 ## User Story ID: #6
 
+![image](https://user-images.githubusercontent.com/116464424/226479764-4d680896-36b6-42c2-9e07-62886a3e0776.png)
+
 ## User Story ID: #7
+
+![image](https://user-images.githubusercontent.com/116464424/226479923-eeb90704-8f38-47c8-b85a-6aefc7a479e3.png)
 
 ## User Story ID: #8
 
