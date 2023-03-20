@@ -6,6 +6,7 @@ I am a Seller and I want to check my listings the moment I login because, I valu
 
 ### Breakdown 1:
 
+We would setup a portal for the seller, once they login, the account will pull their current listings from the database and display them.
 
 ## User Story ID: #2
 
@@ -13,6 +14,7 @@ I am a Seller and I want to have a more secure login process because, I highly v
 
 ### Breakdown 2:
 
+Setup an email database which stores the emails of sellers, then, when a user with a seller tag logs in, it will send a verification email to them. Once the email code is verified, the user is then returned to their seller portal.
 
 ## User Story ID: #3
 
@@ -20,6 +22,7 @@ I am a Seller and I want to check my messages the moment I login because, commun
 
 ### Breakdown 3:
 
+We would setup a portal for the seller, once they login, the account will pull their message history and any new messages from the database and display them.
 
 ## User Story ID: #4
 
