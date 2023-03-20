@@ -6,7 +6,7 @@
 
 ## User Story ID: #2
 
-![Login](https://user-images.githubusercontent.com/51760190/223496686-9ba5a520-a1c8-4040-ac58-f3a41a3f4786.png)
+![selleracc_State](https://user-images.githubusercontent.com/51760190/226426886-cce3a282-b575-49f0-8e41-2fed9aee189d.png)
 
 ## User Story ID: #3
 
