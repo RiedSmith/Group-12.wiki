@@ -10,7 +10,7 @@ There are 4 Use case diagrams attached for each of the 4 users
 ## Buyer Use Case Diagram
 
 
-![Buyer_UCD](https://user-images.githubusercontent.com/51760190/221083386-524b0b8b-a366-4fa9-8c40-d72beca15511.png)
+![buyer_use_case](https://user-images.githubusercontent.com/51760190/226481233-0bc451d1-13b4-4391-866f-06289509a3a5.jpg)
 
 
 ## Seller Use Case Diagram
