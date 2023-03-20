@@ -14,7 +14,11 @@
 
 ## User Story ID: #4
 
+![image](https://user-images.githubusercontent.com/116464424/226213969-207adfae-a377-4d95-a437-742aa3df3b1d.png)
+
 ## User Story ID: #5
+
+![UMLStateDiagram5 drawio](https://user-images.githubusercontent.com/116464424/222985538-0368477e-1a9b-4d3f-9af7-6ae2c8811be2.png)
 
 ## User Story ID: #6
 
