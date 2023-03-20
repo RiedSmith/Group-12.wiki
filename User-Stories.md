@@ -28,26 +28,30 @@ We would setup a portal for the seller, once they login, the account will pull t
 
 As a buyer, I want to be able to create an account and then view any listings near my location, to see if I can meet up with the seller.
 
-### Breakdown 4: To accomplish this goal, we would set up a database that will store the user's information. Thus use the user's location provided and display other listings near the seller. Buyers will be able to then message the seller of his or her listing and discuss a place to meet up and make the transaction.
+### Breakdown 4:
+To accomplish this goal, we would set up a database that will store the user's information. Thus use the user's location provided and display other listings near the seller. Buyers will be able to then message the seller of his or her listing and discuss a place to meet up and make the transaction.
 
 
 ## User Story ID: #5
 
 As a buyer, I want to be able to view the items I have on a watchlist, as I might want to make a decision later.
 
-### Breakdown 5: To accomplish this goal, we have a database that would store any listing the user would like to add to their watchlist. This watchlist will only be shown to the user who has added it to their watchlist. The user could then refer back to the listing and decide whether or not they would like to inquire the seller about the item of interest.
+### Breakdown 5:
+To accomplish this goal, we have a database that would store any listing the user would like to add to their watchlist. This watchlist will only be shown to the user who has added it to their watchlist. The user could then refer back to the listing and decide whether or not they would like to inquire the seller about the item of interest.
 
 ## User Story ID: #6
 
 As a buyer, I want to be able to directly message the seller about an item, just to see if it's something I'd be sure I'd want to buy.
 
-### Breakdown 6: To accomplish this goal, we would set up a database for users to create and send messages to each other. This contact would only be done if the seller has listed something that they want to sell and the buyer selects the option to contact the seller. They could then exchange information to create a meet-up and make their transaction.
+### Breakdown 6:
+To accomplish this goal, we would set up a database for users to create and send messages to each other. This contact would only be done if the seller has listed something that they want to sell and the buyer selects the option to contact the seller. They could then exchange information to create a meet-up and make their transaction.
 
 ## User Story ID: #7
 
 As a buyer, I want to be able to filter certain items I am looking for, this would help me find more specific listings faster.
 
-### Breakdown 7:To accomplish this goal, we would set up a database for users to use keywords to filter their specific searches. The keywords would fall under categories that could show the item or similar items that people have listed on their page.
+### Breakdown 7:
+To accomplish this goal, we would set up a database for users to use keywords to filter their specific searches. The keywords would fall under categories that could show the item or similar items that people have listed on their page.
 
 ## User Story ID: #8
 
