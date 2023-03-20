@@ -74,10 +74,22 @@ In order to complete this task, we must create a button with a link to an input 
 
 As an admin, I want to be able to see what sellers have sold to which buyers.
 
+### Breakdown 11:
+
+In order to complete this task we must develop an admin portal, that allows the admin to access specific functions. From the portal, the admin will be able to use a function to see recently sold items. This function will allow the admin to see items that have been registered as recently sold in the website database.
+
 ## User Story ID: #12
 
 As an admin, I want to be able to check the traffic on the site, and how many users are active at any given time.
 
+### Breakdown 12:
+
+In order to complete this task we must develop an admin portal, that allows the admin to access specific functions. From the portal, the admin will be able to use a function to monitor website traffic. This function will allow the admin to see activity on the website from the website server.
+
 ## User Story ID: #13
 
 As an admin, I want to be able to check user reports and take proper action.
+
+### Breakdown 13:
+
+In order to complete this task we must develop an admin portal, that allows the admin to access specific functions. From the portal, the admin will be able to access a list of recent reports. The admin can then either dismiss a report, or accept it. Accepting a report will give the admin the option to delete the listing or delete the account.
