@@ -36,6 +36,12 @@
 
 ## User Story ID: #10
 
+![image](https://user-images.githubusercontent.com/123522335/226510531-7f03e298-6031-45f8-953b-5326a1d02575.png)
+
 ## User Story ID: #11
 
+![image](https://user-images.githubusercontent.com/123522335/226510562-250bde2b-ea99-4d4f-b74c-30292728c762.png)
+
 ## User Story ID: #12
+
+![image](https://user-images.githubusercontent.com/123522335/226510576-962e29e8-8bc3-4f72-8e9a-825e2aed4290.png)
