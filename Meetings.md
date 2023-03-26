@@ -24,3 +24,6 @@ Completed architecture diagram and began to work on fixing errors in our state a
 
 ## Meeting 3/19/23 (60 minutes)
 Finished fixing our state and sequence diagrams and made a concept map of our component level design diagram. Closed issues regarding fixing our diagrams and fixed minor errors in the architecture diagram.
+
+## Meeting 3/26/23 (45 minutes)
+Downloaded and setup Django packages and began laying out framework for a basic homepage.
