@@ -27,3 +27,6 @@ Finished fixing our state and sequence diagrams and made a concept map of our co
 
 ## Meeting 3/26/23 (45 minutes)
 Downloaded and setup Django packages and began laying out framework for a basic homepage.
+
+## Meeting 4/2/23 (60 minutes)
+Began working on coding the back-end of our website. Made push/pull requests with updated code.
