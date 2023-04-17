@@ -1,4 +1,5 @@
-## Test case 1 - 5
+## Test cases 1 - 5
+
 class ProfileFormTests(TestCase):
     def test_valid_form(self):
         form = ProfileForm({
