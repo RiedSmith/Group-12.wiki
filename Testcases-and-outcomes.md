@@ -9,8 +9,6 @@ from datetime import datetime
 from myapp.models import Listing, User
 from myapp.forms import ListingForm
 
-
-# Create your tests here.
 class ProfileFormTestCase(TestCase):
     def setUp(self):
         self.user_data = {
@@ -203,6 +201,7 @@ class ListingFormTest(TestCase):
         form = ListingForm(data=form_data)
         self.assertFalse(form.is_valid())
 
+## summary
 ProfileFormTestCase contains tests for the ProfileForm, which is a form used for user registration. Tests in this class include checking that the form is valid when all fields are filled out correctly, checking that all required fields are indeed required, checking that the username field is unique, checking that the email field accepts valid email addresses, and checking that the account type field accepts valid choices.
 
 ListingModelTest contains tests for the Listing model, which represents an item for sale in the web application. Tests in this class include checking that a listing can be created with the correct fields, and that the str method of the Listing model returns the expected string.
