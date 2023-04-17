@@ -62,7 +62,7 @@ class ProfileFormTests(TestCase):
 
 ## These test cases cover some common scenarios such as valid form submission, missing required fields, invalid email format, passwords that do not match, and an invalid choice for the account type field. You can customize them as needed to fit your specific requirements.
 ================================================================
-## Test cases 6-10
+## Test cases 6-15
 
 class ProfileFormTestCase(TestCase):
     def setUp(self):
