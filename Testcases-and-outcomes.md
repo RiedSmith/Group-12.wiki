@@ -175,20 +175,6 @@ class ListingTestCase(TestCase):
         self.assertEqual(product.sellerID, 5678)
         self.assertEqual(product.listingID, 9012)
 
-Test Case: Send a message between two users
-from .models import Messages
-
-class MessagesTestCase(TestCase):
-    def setUp(self):
-        user1 = User.objects.create_user(username="user1", email="user1@test.com", password="testpassword")
-        user2 = User.objects.create_user(username="user2", email="user2@test.com", password="testpassword")
-        Messages.objects.create(body="Test message", senderID=user1.id, targetID=user2.id)
-    
-    def test_message_sending(self):
-        user1 = User.objects.get(username="user1")
-        user2 = User.objects.get(username="user2")
-        message = Messages.objects.get(senderID=user1.id, targetID=user2.id)
-        self.assertEqual(message.body, "Test message")
 Test Case: Add a Listing object to a user's watchlist
 from .models import Listing, Watchlist
 
