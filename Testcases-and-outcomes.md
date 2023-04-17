@@ -208,6 +208,6 @@ class WatchlistTestCase(TestCase):
 
 ## The first set of test cases, ProfileFormTestCase, tests the functionality of a form called ProfileForm. This form is used to allow users to update their profile information. The test cases ensure that the form is correctly validated, required fields are properly identified, and that various field-specific constraints are enforced (e.g. email addresses must be valid, usernames must be unique, etc.).
 
-The second set of test cases, ProfileModelTest and ListingModelTest, tests the functionality of two models in the application, Profile and Listing. These test cases ensure that the models correctly store and retrieve data.
+## The second set of test cases, ProfileModelTest and ListingModelTest, tests the functionality of two models in the application, Profile and Listing. These test cases ensure that the models correctly store and retrieve data.
 
-The third set of test cases, ListingTestCase, MessagesTestCase, and WatchlistTestCase, tests various other components of the application. These test cases ensure that a listing can be created and retrieved, that messages can be sent between two users, and that a listing can be added to a user's watchlist.
+## The third set of test cases, ListingTestCase, MessagesTestCase, and WatchlistTestCase, tests various other components of the application. These test cases ensure that a listing can be created and retrieved, that messages can be sent between two users, and that a listing can be added to a user's watchlist.
