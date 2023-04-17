@@ -195,3 +195,28 @@ class WatchlistTestCase(TestCase):
 ## The second set of test cases, ProfileModelTest and ListingModelTest, tests the functionality of two models in the application, Profile and Listing. These test cases ensure that the models correctly store and retrieve data.
 
 ## The third set of test cases, ListingTestCase, MessagesTestCase, and WatchlistTestCase, tests various other components of the application. These test cases ensure that a listing can be created and retrieved, that messages can be sent between two users, and that a listing can be added to a user's watchlist.
+
+class WatchlistTestCase(TestCase):
+    def setUp(self):
+        self.user1 = User.objects.create_user(username="user1", email="user1@test.com", password="password123")
+        self.user2 = User.objects.create_user(username="user2", email="user2@test.com", password="password123")
+        self.listing1 = Listing.objects.create(productName="Product1", sellerID=self.user1, price=50.00)
+        self.listing2 = Listing.objects.create(productName="Product2", sellerID=self.user1, price=100.00)
+        self.listing3 = Listing.objects.create(productName="Product3", sellerID=self.user2, price=75.00)
+        self.watchlist1 = Watchlist.objects.create(Owner=self.user1)
+        self.watchlist2 = Watchlist.objects.create(Owner=self.user2)
+
+    def test_watchlist_creation(self):
+        self.assertEqual(self.watchlist1.Owner.username, "user1")
+        self.assertEqual(self.watchlist2.Owner.username, "user2")
+
+    def test_watchlist_add_listing(self):
+        self.watchlist1.item.add(self.listing1)
+        self.watchlist1.item.add(self.listing2)
+        self.assertEqual(self.watchlist1.item.count(), 2)
+        self.assertEqual(self.watchlist2.item.count(), 0)
+        self.watchlist2.item.add(self.listing3)
+        self.assertEqual(self.watchlist2.item.count(), 1)
+        self.assertEqual(self.watchlist2.item.first().productName, "Product3")
+
+## In the first test case, we check if the Watchlist instance is created successfully and if the Owner attribute is assigned correctly to the User object. In the second test case, we check if a listing can be added to a user's Watchlist using the add() method, and if the count of items in the Watchlist updates accordingly. We also check if the Watchlist instance of a different user remains unaffected.
