@@ -7,69 +7,10 @@ from .models import *
 from .models import Listing, Watchlist
 from datetime import datetime
 from myapp.models import Listing, User
-
-class ProfileFormTests(TestCase):
-    def test_valid_form(self):
-        form = ProfileForm({
-            'username': 'testuser',
-            'email': 'test@test.com',
-            'password1': 'testpass',
-            'password2': 'testpass',
-            'account_type': 'B',
-            'location': 'New York'
-        })
+from myapp.forms import ListingForm
 
 
-    def test_missing_required_field(self):
-        form = ProfileForm({
-            'username': 'testuser',
-            'email': '',
-            'password1': 'testpass',
-            'password2': 'testpass',
-            'account_type': 'B',
-            'location': 'New York'
-        })
-        self.assertFalse(form.is_valid())
-        self.assertEqual(form.errors['email'], ['This field is required.'])
-
-    def test_invalid_email_format(self):
-        form = ProfileForm({
-            'username': 'testuser',
-            'email': 'test',
-            'password1': 'testpass',
-            'password2': 'testpass',
-            'account_type': 'B',
-            'location': 'New York'
-        })
-        self.assertFalse(form.is_valid())
-        self.assertEqual(form.errors['email'], ['Enter a valid email address.'])
-
-    def test_passwords_do_not_match(self):
-        form = ProfileForm({
-            'username': 'testuser',
-            'email': 'test@test.com',
-            'password1': 'testpass',
-            'password2': 'wrongpass',
-            'account_type': 'B',
-            'location': 'New York'
-        })
-        self.assertFalse(form.is_valid())
-        self.assertEqual(form.errors['password2'], ['The two password fields didn’t match.'])
-
-    def test_invalid_account_type_choice(self):
-        form = ProfileForm({
-            'username': 'testuser',
-            'email': 'test@test.com',
-            'password1': 'testpass',
-            'password2': 'testpass',
-            'account_type': 'X',
-            'location': 'New York'
-        })
-        self.assertFalse(form.is_valid())
-        self.assertEqual(form.errors['account_type'], ['Select a valid choice. X is not one of the available choices.'])
-
-## These test cases cover some common scenarios such as valid form submission, missing required fields, invalid email format, passwords that do not match, and an invalid choice for the account type field. You can customize them as needed to fit your specific requirements.
-
+# Create your tests here.
 class ProfileFormTestCase(TestCase):
     def setUp(self):
         self.user_data = {
@@ -139,13 +80,6 @@ class ProfileFormTestCase(TestCase):
         self.assertFalse(form.is_valid())
         self.assertIn('account_type', form.errors)
 
-class ProfileModelTest(TestCase):
-    def setUp(self):
-        self.user = User.objects.create_user(
-            username='testuser', email='test@test.com', password='testpass')
-        self.profile = Profile.objects.create(
-            user=self.user, email='test@test.com', account_type='Buyer', location='New York')
-
 class ListingModelTest(TestCase):
     def setUp(self):
         self.user = User.objects.create_user(username='seller1', password='password')
@@ -177,34 +111,102 @@ class WatchlistTestCase(TestCase):
         watchlist = Watchlist.objects.create(Owner=user)
         watchlist.item.add(listing)
     
+class ProfileFormTests(TestCase): 
+    def test_valid_form(self): 
+        form = ProfileForm({ 'username': 'testuser', 'email': 'test@test.com', 'password1': 'testpass', 'password2': 'testpass', 'account_type': 'B', 'location': 'New York' })
 
-## The first set of test cases, ProfileFormTestCase, tests the functionality of a form called ProfileForm. This form is used to allow users to update their profile information. The test cases ensure that the form is correctly validated, required fields are properly identified, and that various field-specific constraints are enforced (e.g. email addresses must be valid, usernames must be unique, etc.).
+    def test_missing_required_field(self):
+        form = ProfileForm({
+            'username': 'testuser',
+            'email': '',
+            'password1': 'testpass',
+            'password2': 'testpass',
+            'account_type': 'B',
+            'location': 'New York'
+        })
+        self.assertFalse(form.is_valid())
+        self.assertEqual(form.errors['email'], ['This field is required.'])
 
-## The second set of test cases, ProfileModelTest and ListingModelTest, test the functionality of two models in the application, Profile and Listing. These test cases ensure that the models correctly store and retrieve data.
+    def test_invalid_email_format(self):
+        form = ProfileForm({
+            'username': 'testuser',
+            'email': 'test',
+            'password1': 'testpass',
+            'password2': 'testpass',
+            'account_type': 'B',
+            'location': 'New York'
+        })
+        self.assertFalse(form.is_valid())
 
-## The third set of test cases, ListingTestCase and WatchlistTestCase, test various other components of the application. These test cases ensure that a listing can be created and retrieved, that messages can be sent between two users, and that a listing can be added to a user's watchlist.
+    def test_passwords_do_not_match(self):
+        form = ProfileForm({
+            'username': 'testuser',
+            'email': 'test@test.com',
+            'password1': 'testpass',
+            'password2': 'wrongpass',
+            'account_type': 'B',
+            'location': 'New York'
+        })
+        self.assertFalse(form.is_valid())
+        self.assertEqual(form.errors['password2'], ['The two password fields didn’t match.'])
 
-class WatchlistTestCase(TestCase):
-    def setUp(self):
-        self.user1 = User.objects.create_user(username="user1", email="user1@test.com", password="password123")
-        self.user2 = User.objects.create_user(username="user2", email="user2@test.com", password="password123")
-        self.listing1 = Listing.objects.create(productName="Product1", sellerID=self.user1, price=50.00)
-        self.listing2 = Listing.objects.create(productName="Product2", sellerID=self.user1, price=100.00)
-        self.listing3 = Listing.objects.create(productName="Product3", sellerID=self.user2, price=75.00)
-        self.watchlist1 = Watchlist.objects.create(Owner=self.user1)
-        self.watchlist2 = Watchlist.objects.create(Owner=self.user2)
+    def test_invalid_account_type_choice(self):
+        form = ProfileForm({
+            'username': 'testuser',
+            'email': 'test@test.com',
+            'password1': 'testpass',
+            'password2': 'testpass',
+            'account_type': 'X',
+            'location': 'New York'
+        })
+        self.assertFalse(form.is_valid())
+        self.assertEqual(form.errors['account_type'], ['Select a valid choice. X is not one of the available choices.'])
 
-    def test_watchlist_creation(self):
-        self.assertEqual(self.watchlist1.Owner.username, "user1")
-        self.assertEqual(self.watchlist2.Owner.username, "user2")
+    class WatchlistTestCase(TestCase): 
+        def setUp(self): 
+            self.user1 = User.objects.create_user(username="user1", email="user1@test.com", password="password123") 
+            self.user2 = User.objects.create_user(username="user2", email="user2@test.com", password="password123") 
+            self.listing1 = Listing.objects.create(productName="Product1", sellerID=self.user1, price=50.00) 
+            self.listing2 = Listing.objects.create(productName="Product2", sellerID=self.user1, price=100.00) 
+            self.listing3 = Listing.objects.create(productName="Product3", sellerID=self.user2, price=75.00) 
+            self.watchlist1 = Watchlist.objects.create(Owner=self.user1) 
+            self.watchlist2 = Watchlist.objects.create(Owner=self.user2)
 
-    def test_watchlist_add_listing(self):
-        self.watchlist1.item.add(self.listing1)
-        self.watchlist1.item.add(self.listing2)
-        self.assertEqual(self.watchlist1.item.count(), 2)
-        self.assertEqual(self.watchlist2.item.count(), 0)
-        self.watchlist2.item.add(self.listing3)
-        self.assertEqual(self.watchlist2.item.count(), 1)
-        self.assertEqual(self.watchlist2.item.first().productName, "Product3")
+        def test_watchlist_creation(self):
+            self.assertEqual(self.watchlist1.Owner.username, "user1")
+            self.assertEqual(self.watchlist2.Owner.username, "user2")
 
-## In the test case, we check if the Watchlist instance is created successfully and if the Owner attribute is assigned correctly to the User object. In the second test case, we check if a listing can be added to a user's Watchlist using the add() method, and if the count of items in the Watchlist updates accordingly. We also check if the Watchlist instance of a different user remains unaffected.
+        def test_watchlist_add_listing(self):
+            self.watchlist1.item.add(self.listing1)
+            self.watchlist1.item.add(self.listing2)
+            self.assertEqual(self.watchlist1.item.count(), 2)
+            self.assertEqual(self.watchlist2.item.count(), 0)
+            self.watchlist2.item.add(self.listing3)
+            self.assertEqual(self.watchlist2.item.count(), 1)
+            self.assertEqual(self.watchlist2.item.first().productName, "Product3")
+
+class ListingFormTest(TestCase):
+    def test_valid_form(self):
+        form_data = {
+            'productName': 'Product Test',
+            'desc': 'This is a test description',
+            'price': 100,
+        }
+        form = ListingForm(data=form_data)
+        
+    def test_invalid_form(self):
+        form_data = {
+            'productName': '',
+            'desc': 'This is a test description',
+            'price': 0,
+        }
+        form = ListingForm(data=form_data)
+        self.assertFalse(form.is_valid())
+
+ProfileFormTestCase contains tests for the ProfileForm, which is a form used for user registration. Tests in this class include checking that the form is valid when all fields are filled out correctly, checking that all required fields are indeed required, checking that the username field is unique, checking that the email field accepts valid email addresses, and checking that the account type field accepts valid choices.
+
+ListingModelTest contains tests for the Listing model, which represents an item for sale in the web application. Tests in this class include checking that a listing can be created with the correct fields, and that the str method of the Listing model returns the expected string.
+
+WatchlistTestCase contains tests for the Watchlist model, which represents a list of items that a user is interested in. Tests in this class include checking that an item can be added to a user's watchlist.
+
+ProfileFormTests contains more tests for the ProfileForm form, including tests for missing required fields, invalid email format, passwords not matching, and invalid account type choice.
