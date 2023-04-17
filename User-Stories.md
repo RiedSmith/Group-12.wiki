@@ -53,10 +53,11 @@ To accomplish this goal, we have a database that would store any listing the use
 
 ### Acceptance Testing 5:
 
-- User logins in with a buyer account and is redirected to the buyer portal
+- User logs in with a buyer account and is redirected to the buyer portal
 - User must add items to their wishlist
 - User will then click on the wishlist button
 - Items will be displayed in the wishlist portal
+- Finished
 
 ## User Story ID: #6
 
@@ -80,6 +81,7 @@ To accomplish this goal, we would set up a database for users to use keywords to
 - Enter username and password
 - Click the search bar and enter a name of an item
 - The page will then display all items with the same name
+- Finished
 
 ## User Story ID: #8
 
@@ -92,6 +94,7 @@ In order to complete this task, we must display item listings to the user withou
 
 - Guest enters the mainpage
 - Mainpage will then display the listings from all sellers
+- Finished
 
 ## User Story ID: #9
 
@@ -106,6 +109,7 @@ In order to complete this task, we must develop a search bar that takes input an
 - Click the search bar
 - Enter a name of an item
 - Webpage displays item listings with the keyword in the title
+- Finished
 
 ## User Story ID: #10
 
@@ -119,6 +123,7 @@ In order to complete this task, we must create a button with a link to an input 
 - Guest will click the register button
 - Guest will enter the necessary information to create an account
 - Webpage will redirect the guest based on the account type created
+- Finished
 
 ## User Story ID: #11
 
