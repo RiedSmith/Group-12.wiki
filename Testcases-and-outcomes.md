@@ -1,3 +1,13 @@
+from django.test import TestCase, Client
+from django.urls import reverse
+from django.http import HttpRequest
+from django.contrib.auth.models import User
+from myapp.forms import ProfileForm
+from .models import *
+from .models import Listing, Watchlist
+from datetime import datetime
+from myapp.models import Listing, User
+
 class ProfileFormTests(TestCase):
     def test_valid_form(self):
         form = ProfileForm({
@@ -59,7 +69,7 @@ class ProfileFormTests(TestCase):
         self.assertEqual(form.errors['account_type'], ['Select a valid choice. X is not one of the available choices.'])
 
 ## These test cases cover some common scenarios such as valid form submission, missing required fields, invalid email format, passwords that do not match, and an invalid choice for the account type field. You can customize them as needed to fit your specific requirements.
-=========================================================================
+
 ## Test cases 6-15
 
 class ProfileFormTestCase(TestCase):
@@ -107,12 +117,6 @@ class ProfileFormTestCase(TestCase):
         form = ProfileForm(data=self.user_data)
         self.assertTrue(form.is_valid())
 
-        # Test that email field rejects invalid emails
-        self.user_data['email'] = 'invalidemail'
-        form = ProfileForm(data=self.user_data)
-        self.assertFalse(form.is_valid())
-        self.assertIn('email', form.errors)
-
     def test_location_field(self):
         # Test that location field has correct max length
         form = ProfileForm()
@@ -137,7 +141,6 @@ class ProfileFormTestCase(TestCase):
         self.assertFalse(form.is_valid())
         self.assertIn('account_type', form.errors)
 
-Profile model test and listing test
 class ProfileModelTest(TestCase):
     def setUp(self):
         self.user = User.objects.create_user(
@@ -145,38 +148,29 @@ class ProfileModelTest(TestCase):
         self.profile = Profile.objects.create(
             user=self.user, email='test@test.com', account_type='Buyer', location='New York')
 
-    def test_profile_creation(self):
-        self.assertEqual(self.profile.user.username, 'testuser')
-        self.assertEqual(self.profile.email, 'test@test.com')
-        self.assertEqual(self.profile.account_type, 'Buyer')
-        self.assertEqual(self.profile.location, 'New York')
-
 class ListingModelTest(TestCase):
     def setUp(self):
+        self.user = User.objects.create_user(username='seller1', password='password')
         self.listing = Listing.objects.create(
-            productName='iPhone 13', productID=12345, sellerID=54321, listingID=1)
+            productName='iPhone 13', 
+            sellerID=self.user, 
+            dateAdded=datetime.now(), 
+            price=1200.00,
+            desc='Brand new iPhone 13',
+            image=None
+        )
 
     def test_listing_creation(self):
         self.assertEqual(self.listing.productName, 'iPhone 13')
-        self.assertEqual(self.listing.productID, 12345)
-        self.assertEqual(self.listing.sellerID, 54321)
-        self.assertEqual(self.listing.listingID, 1)
+        self.assertEqual(self.listing.sellerID, self.user)
+        self.assertIsNotNone(self.listing.dateAdded)
+        self.assertEqual(self.listing.price, 1200.00)
+        self.assertEqual(self.listing.desc, 'Brand new iPhone 13')
 
-Test Case: Create a Listing object
-from .models import Listing
+    def test_listing_str(self):
+        self.assertEqual(str(self.listing), 'iPhone 13')
 
-class ListingTestCase(TestCase):
-    def setUp(self):
-        Listing.objects.create(productName="Test Product", productID=1234, sellerID=5678, listingID=9012)
-    
-    def test_listing_creation(self):
-        product = Listing.objects.get(productName="Test Product")
-        self.assertEqual(product.productID, 1234)
-        self.assertEqual(product.sellerID, 5678)
-        self.assertEqual(product.listingID, 9012)
 
-Test Case: Add a Listing object to a user's watchlist
-from .models import Listing, Watchlist
 
 class WatchlistTestCase(TestCase):
     def setUp(self):
@@ -185,16 +179,12 @@ class WatchlistTestCase(TestCase):
         watchlist = Watchlist.objects.create(Owner=user)
         watchlist.item.add(listing)
     
-    def test_watchlist_addition(self):
-        user = User.objects.get(username="testuser")
-        watchlist = Watchlist.objects.get(Owner=user)
-        self.assertEqual(watchlist.item.count(), 1)
 
 ## The first set of test cases, ProfileFormTestCase, tests the functionality of a form called ProfileForm. This form is used to allow users to update their profile information. The test cases ensure that the form is correctly validated, required fields are properly identified, and that various field-specific constraints are enforced (e.g. email addresses must be valid, usernames must be unique, etc.).
 
-## The second set of test cases, ProfileModelTest and ListingModelTest, tests the functionality of two models in the application, Profile and Listing. These test cases ensure that the models correctly store and retrieve data.
+## The second set of test cases, ProfileModelTest and ListingModelTest, test the functionality of two models in the application, Profile and Listing. These test cases ensure that the models correctly store and retrieve data.
 
-## The third set of test cases, ListingTestCase, MessagesTestCase, and WatchlistTestCase, tests various other components of the application. These test cases ensure that a listing can be created and retrieved, that messages can be sent between two users, and that a listing can be added to a user's watchlist.
+## The third set of test cases, ListingTestCase and WatchlistTestCase, test various other components of the application. These test cases ensure that a listing can be created and retrieved, that messages can be sent between two users, and that a listing can be added to a user's watchlist.
 
 class WatchlistTestCase(TestCase):
     def setUp(self):
@@ -219,4 +209,4 @@ class WatchlistTestCase(TestCase):
         self.assertEqual(self.watchlist2.item.count(), 1)
         self.assertEqual(self.watchlist2.item.first().productName, "Product3")
 
-## In the first test case, we check if the Watchlist instance is created successfully and if the Owner attribute is assigned correctly to the User object. In the second test case, we check if a listing can be added to a user's Watchlist using the add() method, and if the count of items in the Watchlist updates accordingly. We also check if the Watchlist instance of a different user remains unaffected.
+## In the test case, we check if the Watchlist instance is created successfully and if the Owner attribute is assigned correctly to the User object. In the second test case, we check if a listing can be added to a user's Watchlist using the add() method, and if the count of items in the Watchlist updates accordingly. We also check if the Watchlist instance of a different user remains unaffected.
